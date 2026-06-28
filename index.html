@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Built for Spirit Bear Massage &amp; Wellness | AG1 Consulting</title>
+<meta name="description" content="A revamped demo website and full SEO and AEO audit built specifically for Spirit Bear Massage & Wellness by AG1 Consulting." />
+<meta name="robots" content="noindex" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{--gold:#C9973A;--gold2:#D4A84B;--black:#000;--surface:#0a0a0f;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.1);--white:#fff;--muted:#a7a7b0}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+  .gold{background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  a{color:inherit;text-decoration:none}
+  .btn{display:inline-block;background:linear-gradient(90deg,var(--gold2),var(--gold));color:#000;font-weight:800;padding:15px 32px;border-radius:40px;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 10px 30px rgba(201,151,58,.3)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(201,151,58,.45)}
+  .btn-ghost{background:transparent;color:var(--gold);border:1.5px solid rgba(201,151,58,.5);box-shadow:none}
+
+  header{text-align:center;padding:64px 24px 36px;background:radial-gradient(circle at 50% -10%,rgba(201,151,58,.18),transparent 60%)}
+  .brands{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:30px;flex-wrap:wrap}
+  .brandtag{font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+  .brandtag .sub{display:block;font-size:.7rem;font-weight:600;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+  .x{color:var(--muted);font-size:1.3rem}
+  header h1{font-size:clamp(2rem,4.6vw,3.1rem);font-weight:800;letter-spacing:-.02em;margin-bottom:16px;line-height:1.12}
+  header p{color:var(--muted);max-width:600px;margin:0 auto 28px;font-size:1.1rem}
+
+  .stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:34px 0 8px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 26px;min-width:150px;backdrop-filter:blur(8px)}
+  .stat .n{font-size:1.9rem;font-weight:800}
+  .stat .l{font-size:.82rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+  section{padding:46px 0}
+  .lead-in{text-align:center;max-width:680px;margin:0 auto 38px}
+  .lead-in h2{font-size:1.8rem;font-weight:800;margin-bottom:12px}
+  .lead-in p{color:var(--muted)}
+
+  .acc{max-width:820px;margin:0 auto;display:grid;gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;backdrop-filter:blur(8px)}
+  .item>button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 24px;background:none;border:0;color:#fff;font-size:1.12rem;font-weight:700;cursor:pointer;text-align:left}
+  .item .body{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .item .body .inner{padding:0 24px 24px;color:#d8d8de}
+  .item.open .body{max-height:1400px}
+  .item .plus{color:var(--gold);font-size:1.5rem;flex:none;transition:transform .3s ease}
+  .item.open .plus{transform:rotate(45deg)}
+  .item h4{color:var(--gold);font-size:.92rem;text-transform:uppercase;letter-spacing:.08em;margin:16px 0 8px}
+  .item ul{padding-left:18px;display:grid;gap:7px}
+  .item li{font-size:.97rem}
+  .pill{display:inline-block;background:rgba(201,151,58,.14);color:var(--gold);border:1px solid rgba(201,151,58,.3);padding:5px 13px;border-radius:20px;font-size:.8rem;font-weight:700;margin:3px 4px 0 0}
+
+  .grade{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+  .gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;text-align:center;min-width:120px}
+  .gcard .g{font-size:1.5rem;font-weight:800;color:var(--gold)}
+  .gcard .t{font-size:.78rem;color:var(--muted)}
+
+  .previews{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:820px;margin:0 auto}
+  .pv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center;backdrop-filter:blur(8px)}
+  .pv h3{font-size:1.15rem;margin-bottom:8px}
+  .pv p{color:var(--muted);font-size:.92rem;margin-bottom:18px}
+
+  .process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:880px;margin:0 auto}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center}
+  .step .n{width:38px;height:38px;border-radius:50%;background:linear-gradient(90deg,var(--gold2),var(--gold));color:#000;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+  .step h4{font-size:1rem;margin-bottom:6px}
+  .step p{font-size:.86rem;color:var(--muted)}
+
+  .cta{text-align:center;background:radial-gradient(circle at 50% 120%,rgba(201,151,58,.18),transparent 60%);border-top:1px solid var(--line);margin-top:30px}
+  .cta h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:14px}
+  .cta p{color:var(--muted);max-width:540px;margin:0 auto 26px}
+  footer{text-align:center;padding:40px 24px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(max-width:760px){.process{grid-template-columns:1fr 1fr}.previews{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brands">
+    <span class="brandtag gold">AG1 CONSULTING<span class="sub">Full-Stack Marketing</span></span>
+    <span class="x">&times;</span>
+    <span class="brandtag">SPIRIT BEAR<span class="sub">Massage &amp; Wellness</span></span>
+  </div>
+  <h1>Built specifically for <span class="gold">Spirit Bear Massage &amp; Wellness</span></h1>
+  <p>A revamped demo website and a full SEO &amp; AEO audit, created for Nita Sankar, RMT. Yours to keep, whether we work together or not.</p>
+  <a class="btn" href="#deliverables">See what I built</a>
+  <div class="stats">
+    <div class="stat reveal"><div class="n gold">2</div><div class="l">Deliverables</div></div>
+    <div class="stat reveal"><div class="n gold">1</div><div class="l">Live demo page</div></div>
+    <div class="stat reveal"><div class="n gold">9</div><div class="l">Fixes mapped</div></div>
+  </div>
+</header>
+
+<section>
+  <div class="lead-in reveal">
+    <h2>The short version</h2>
+    <p>You own the rarest thing in local service: a real niche (fragrance-free, scent-free massage) with built-in demand and almost no competition. Your website hides that niche from Google and from AI assistants, so the people searching for exactly what you do cannot find you. Fix the site and you own the category in Edmonton.</p>
+  </div>
+  <div class="grade reveal">
+    <div class="gcard"><div class="g">F</div><div class="t">Crawlability</div></div>
+    <div class="gcard"><div class="g">D</div><div class="t">On-page SEO</div></div>
+    <div class="gcard"><div class="g">D</div><div class="t">Local SEO</div></div>
+    <div class="gcard"><div class="g">F</div><div class="t">AEO</div></div>
+    <div class="gcard"><div class="g">A-</div><div class="t">The wedge</div></div>
+  </div>
+</section>
+
+<section id="deliverables">
+  <div class="lead-in reveal"><h2>What I built for you</h2><p>Tap each to open.</p></div>
+  <div class="acc">
+
+    <div class="item reveal">
+      <button>1. Full SEO &amp; AEO Audit<span class="plus">+</span></button>
+      <div class="body"><div class="inner">
+        <p>A plain-English audit of why a strong business is nearly invisible to search engines and AI assistants, with a prioritized fix list.</p>
+        <h4>The five findings that matter most</h4>
+        <ul>
+          <li>Your site renders only in JavaScript, so Google and AI bots see a near-empty page.</li>
+          <li>Your title tag is duplicated keyword soup with no city or service in it.</li>
+          <li>The services shop page returns "Items aren't available for sale yet."</li>
+          <li>No address or phone is readable by crawlers, which cripples map-pack ranking.</li>
+          <li>No structured data, so AI assistants have nothing to quote when someone asks for a scent-free massage in Edmonton.</li>
+        </ul>
+        <h4>What you would own once fixed</h4>
+        <span class="pill">fragrance free massage edmonton</span>
+        <span class="pill">scent free RMT</span>
+        <span class="pill">massage for chemical sensitivity</span>
+        <span class="pill">MVA massage direct billing</span>
+      </div></div>
+    </div>
+
+    <div class="item reveal">
+      <button>2. Revamped Demo Website<span class="plus">+</span></button>
+      <div class="body"><div class="inner">
+        <p>A redesigned homepage that fixes the biggest problems on day one, in your brand: calm, natural, and built around the fragrance-free wedge.</p>
+        <h4>What it proves</h4>
+        <ul>
+          <li>Every word sits in plain HTML, so search engines and AI engines can finally read you.</li>
+          <li>A clean, keyword-true title tag and meta description.</li>
+          <li>LocalBusiness and FAQ structured data baked in, the kind AI assistants quote.</li>
+          <li>The scent-free niche front and centre, with one clear "Book Online" path.</li>
+          <li>A "who this is for" section that speaks straight to migraine, MCS, asthma and injury clients.</li>
+        </ul>
+      </div></div>
+    </div>
+
+    <div class="item reveal">
+      <button>3. The Niche Strategy<span class="plus">+</span></button>
+      <div class="body"><div class="inner">
+        <p>Why fragrance-free is the whole game, and how to turn it into bookings.</p>
+        <ul>
+          <li>Build the one page no Edmonton competitor can honestly copy: the fragrance-free massage page.</li>
+          <li>Own Google Business Profile with "scent-free" in the name and a real review push.</li>
+          <li>Add FAQ content that answers the exact fears your clients have, and feeds AI answers.</li>
+          <li>Repair the booking path so a person in pain becomes a booked appointment in one step.</li>
+        </ul>
+      </div></div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="lead-in reveal"><h2>See it live</h2><p>The two pieces, side by side.</p></div>
+  <div class="previews">
+    <div class="pv reveal">
+      <h3>Revamped Demo Site</h3>
+      <p>Your brand, rebuilt to be read by Google and AI engines, with the scent-free wedge leading.</p>
+      <a class="btn" href="https://andrei170.github.io/spirit-bear-massage-landing/" target="_blank" rel="noopener">Open the demo</a>
+    </div>
+    <div class="pv reveal">
+      <h3>The SEO &amp; AEO Audit</h3>
+      <p>The full findings and the prioritized 9-step action plan, in plain language.</p>
+      <a class="btn btn-ghost" href="https://andrei170.github.io/spirit-bear-massage-hub/audit.html" target="_blank" rel="noopener">Read the audit</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="lead-in reveal"><h2>How I work</h2></div>
+  <div class="process">
+    <div class="step reveal"><div class="n">1</div><h4>Find the wedge</h4><p>Locate the one thing only you can claim.</p></div>
+    <div class="step reveal"><div class="n">2</div><h4>Build it visible</h4><p>Crawlable pages, schema, real content.</p></div>
+    <div class="step reveal"><div class="n">3</div><h4>Fix the path</h4><p>One clean route from search to booked.</p></div>
+    <div class="step reveal"><div class="n">4</div><h4>Fill the calendar</h4><p>GBP, reviews and a small local push.</p></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Want the full build?</h2>
+    <p>Everything above was built specifically for Spirit Bear. The complete engagement turns this demo into a live site that wins every fragrance-free search in Edmonton and fills the calendar.</p>
+    <a class="btn" href="https://calendly.com/ag-copy/call-with-andrei" target="_blank" rel="noopener">Book a call with Andrei</a>
+  </div>
+</section>
+
+<footer>
+  AG1 Consulting &middot; Full-stack marketing for businesses worth being found. Built for Spirit Bear Massage &amp; Wellness. No medical outcomes are claimed; no reviews or client numbers are stated because none were independently verified.
+</footer>
+
+<script>
+  document.querySelectorAll('.item>button').forEach(function(b){
+    b.addEventListener('click',function(){b.parentElement.classList.toggle('open')});
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+<script>window.AG_LEAD='spirit-bear-massage';</script>
+<script src="https://andrei170.github.io/ag1-services/tracker.js?v=2"></script>
+</body>
+</html>
